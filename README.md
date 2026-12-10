@@ -1,4 +1,4 @@
-# Can Machine Learning Tell Investors When a Barrier Reverse Convertible Is Worth Buying?
+# Leopold Enßlin Capstone - Can Machine Learning Tell Investors When a Barrier Reverse Convertible Is Worth Buying?
 
 AI for Finance capstone project (Type A: Free Application), Leopold Enßlin, BBA.
 
